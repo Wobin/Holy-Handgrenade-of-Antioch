@@ -1,0 +1,21 @@
+{
+	"name": "Holy Handgrenade of Antioch",
+	"description": "Plays the Book of Armaments reading while a Sanctification Grenade is held, and the count when it is thrown.",
+	"version": "1.0.0",
+	"author": "Wobin",
+	"homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/1886",
+	"source": "https://github.com/Wobin/Holy-Handgrenade-of-Antioch",
+	"funding": {
+		"kofi": "https://ko-fi.com/wobin_dwonderdog"
+	},
+	"nexusId": "1886",
+	"order": {
+		"require": [
+			"SimpleAudio"
+		],
+		"this_after": [
+			"SimpleAudio"
+		],
+		"this_before": []
+	}
+}
